@@ -1,0 +1,22 @@
+.cache
+.DS_Store
+.idea
+*.log
+*.tgz
+coverage
+dist
+node_modules
+temp
+.eslintcache
+.vercel
+
+# Rendered promo video (docs/promo)
+docs/promo/out
+
+# Copied from models/ when building the CDN bundle
+packages/img-auto-parallax-cdn/models
+
+# Copied from the repo root on pack
+packages/*/LICENSE.md
+packages/img-auto-parallax/README.md
+.turbo
