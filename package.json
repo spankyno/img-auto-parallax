@@ -1,0 +1,30 @@
+{
+  "name": "img-auto-parallax-monorepo",
+  "type": "module",
+  "version": "0.3.1",
+  "private": true,
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "build": "turbo run build --filter=./packages/*",
+    "dev": "pnpm -C docs dev",
+    "docs:build": "pnpm -C docs build",
+    "knip": "knip",
+    "labs": "pnpm -C labs dev",
+    "lint": "eslint --cache",
+    "release": "bumpp -r",
+    "test": "vitest",
+    "typecheck": "turbo run typecheck",
+    "ci": "pnpm run lint && pnpm run typecheck && pnpm run knip && pnpm run build && pnpm run test --run"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "catalog:cli",
+    "@unocss/eslint-plugin": "catalog:cli",
+    "bumpp": "catalog:cli",
+    "eslint": "catalog:cli",
+    "eslint-plugin-format": "catalog:cli",
+    "knip": "catalog:cli",
+    "turbo": "catalog:cli",
+    "typescript": "catalog:cli",
+    "vitest": "catalog:testing"
+  }
+}

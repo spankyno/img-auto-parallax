@@ -1,0 +1,41 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "workspaces": {
+    ".": {},
+    "docs": {
+      "project": [
+        "src/**/*.{ts,vue}",
+        "plugins/**/*.ts"
+      ],
+      "ignoreDependencies": [
+        "@iconify-json/ph",
+        "@iconify-json/uil"
+      ]
+    },
+    "labs": {
+      "project": [
+        "src/**/*.ts"
+      ]
+    },
+    "packages/img-auto-parallax": {
+      "project": [
+        "src/**/*.ts"
+      ]
+    },
+    "packages/img-auto-parallax-build": {
+      "ignoreDependencies": [
+        "img-auto-parallax"
+      ]
+    },
+    "packages/img-auto-parallax-cdn": {
+      "entry": [
+        "tsdown.config.ts"
+      ],
+      "ignoreDependencies": [
+        "img-auto-parallax",
+        "onnxruntime-web",
+        "vgpu"
+      ]
+    }
+  }
+}
